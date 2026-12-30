@@ -37,7 +37,7 @@ pandas==2.2.3
 pillow==11.0.0
 preshed==3.0.9
 protobuf==5.29.1
-pyarrow==18.1.0
+pyarrow==26.0.1
 pydantic==2.10.3
 pydantic_core==2.27.1
 pydeck==0.9.1
